@@ -1,0 +1,11 @@
+# create_excel.py — run once
+import openpyxl
+
+wb = openpyxl.Workbook()
+ws = wb.active
+ws.title = "Employees"
+ws.append(["First Name", "Last Name", "Employee ID"])
+ws.append(["John", "Doe", ""])
+ws.append(["Alice", "Smith", "9999"])
+
+wb.save("data/employees.xlsx")
